@@ -1,13 +1,13 @@
 <script lang="ts">
-  import { page } from '$app/stores';
-  import Badge from '$lib/components/Badge/Badge.svelte';
-  import Button from '$lib/components/Form/Button/Button.svelte';
-  import type { Country } from '$lib/interfaces.js';
+  import { page } from '$app/state';
+  import Badge from '#lib/components/Badge/Badge.svelte';
+  import Button from '#lib/components/Form/Button/Button.svelte';
+  import type { Country } from '#lib/interfaces.js';
   import { tv } from 'tailwind-variants';
 
   const { data } = $props();
 
-  let countries: Country[] = $page.data.countries;
+  let countries: Country[] = page.data.countries;
   let country: Country = $state(data.country[0]);
   let info = $state(data.info);
   let borders: Country[] = countries.filter(({ cioc }) => country.borders.includes(cioc));

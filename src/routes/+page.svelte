@@ -1,8 +1,8 @@
 <script lang="ts">
-  import Card from '$lib/components/Card/Card.svelte';
-  import Input from '$lib/components/Form/Input/Input.svelte';
-  import Select from '$lib/components/Form/Select/Select.svelte';
-  import type { Country } from '$lib/interfaces.js';
+  import Card from '#lib/components/Card/Card.svelte';
+  import Input from '#lib/components/Form/Input/Input.svelte';
+  import Select from '#lib/components/Form/Select/Select.svelte';
+  import type { Country } from '#lib/interfaces.js';
 
   const { data } = $props();
 

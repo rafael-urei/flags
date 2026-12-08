@@ -1,5 +1,5 @@
-import { PUBLIC_API_URL } from '$env/static/public';
-import type { Country } from '$lib/interfaces.js';
+import { PUBLIC_API_URL } from '$app/env/public';
+import type { Country } from '#lib/interfaces.js';
 
 export async function load({ params, fetch }) {
   let url = PUBLIC_API_URL;

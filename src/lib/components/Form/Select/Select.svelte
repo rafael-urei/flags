@@ -6,12 +6,11 @@
 
   const { label: labelStyle, select } = style();
 
-  let open = $state(false)
+  let open = $state(false);
 </script>
 
 <label class={labelStyle()}>
-  <select {...rest} hidden
-  ></select>
+  <select {...rest} hidden></select>
   {open}
   <div class={select()}>
     {#if value}
@@ -29,7 +28,7 @@
       transition:fly={{ y: 10 }}
     >
       {#each items as item}
-        <div class="hover:bg-element-dark p-4">
+        <div class="p-4 hover:bg-element-dark">
           {item.name}
         </div>
       {/each}

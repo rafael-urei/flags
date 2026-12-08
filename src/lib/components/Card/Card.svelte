@@ -1,8 +1,12 @@
 <script lang="ts">
-  import type { Country } from '$lib/interfaces';
+  import type { Country } from '#lib/interfaces.ts';
   import { style } from './style';
 
-  export let country: Country;
+  interface Props {
+    country: Country;
+  }
+
+  let { country }: Props = $props();
 
   const { wrapper, info, name } = style();
 </script>
